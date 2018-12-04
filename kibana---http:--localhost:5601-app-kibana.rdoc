@@ -115,3 +115,7 @@ AGAIN, now with a number
 {
   "acknowledged" : true
 }
+
+possible to add multiple, using _bulk.
+25 min. into the video.
+
