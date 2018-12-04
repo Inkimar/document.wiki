@@ -177,9 +177,15 @@ both must be truth; usage of 'bool' and 'must', 'must_not' and 'should' ....
 
 
 = OBS, From Version 6.3 able to run SQL - prod?
+
+== From Kibana
 version 6.3 - you can execute basic SQL-commands
 -> POST /_xpack/sql?format=txt
 { "query": "SELECT business_city FROM inspections"
 }
 
+== From Elasticsearch
+/usr/share/elasticsearch/bin
+run -> ./elasticsearch-sql-cli
+sql-prompt appears
  
