@@ -119,7 +119,7 @@ AGAIN, now with a number
 possible to add multiple, using _bulk.
 25 min. into the video.
 
-== example search, matching  "business_city": "San Fransisco"  :
+== example search, using 'match'  "business_city": "San Fransisco"  :
 GET /inspections/_doc/_search
 {
   "query": {
@@ -158,3 +158,19 @@ GET /inspections/_doc/_search
   }
 }
 
+== example search, using 'match_phrase'  "business_city": "San Fransisco"  :
+GET /inspections/_doc/_search
+{
+  "query": {
+    "match_phrase": {
+      "business_city": "San Fransisco"
+    }
+  }
+}
+
+== combination of query params (min 30.20) 
+both must be truth; usage of 'bool' and 'must', 'must_not' and 'should' ....
+
+
+
+ 
