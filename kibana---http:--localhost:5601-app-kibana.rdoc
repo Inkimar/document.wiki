@@ -1,4 +1,8 @@
-https://www.elastic.co/webinars/getting-started-elasticsearch?elektra=home&storm=banner
+* Guides:
+* https://www.elastic.co/guide/index.html
+
+* Video:
+* https://www.elastic.co/webinars/getting-started-elasticsearch?elektra=home&storm=banner
 
 
 = Able to run elasticsearch+kibana:
