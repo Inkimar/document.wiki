@@ -29,3 +29,42 @@ POST -> we can specify the name of this index (here = 'inspections', the type is
   "_seq_no" : 0,
   "_primary_term" : 1
 }
+
+== GET /inspections/_doc/_search
+
+== RESPONSE
+{
+  "took" : 14,
+  "timed_out" : false,
+  "_shards" : {
+    "total" : 5,
+    "successful" : 5,
+    "skipped" : 0,
+    "failed" : 0
+  },
+  "hits" : {
+    "total" : 2,
+    "max_score" : 1.0,
+    "hits" : [
+      {
+        "_index" : "inspections",
+        "_type" : "_doc",
+        "_id" : "zMANeWcBpPkIe4StCldm",
+        "_score" : 1.0,
+        "_source" : {
+          "business_address" : "660 Sacramento St",
+          "business_city" : "San Fransisco",
+          "business_id" : "2228"
+        }
+      },
+      {
+        "_index" : "inspections",
+        "_type" : "_doc",
+        "_id" : "ysADeWcBpPkIe4St01cS",
+        "_score" : 1.0,
+        "_source" : { }
+      }
+    ]
+  }
+}
+
