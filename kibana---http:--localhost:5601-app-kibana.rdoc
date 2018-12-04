@@ -77,4 +77,38 @@ POST -> we can specify the name of this index (here = 'inspections', the type is
 
 }
 
-== RESPONSE , an error
+== RESPONSE , an error ( there is a need to specify a document-id)
+
+AGAIN, now with a number
+
+== PUT /inspections/_doc/12345
+{
+
+"business_address":"660 Sacramento St",
+"business_city":"San Fransisco",
+"business_id":"2228"
+
+}
+
+== RESPONSE, from PUT
+{
+  "_index" : "inspections",
+  "_type" : "_doc",
+  "_id" : "12345",
+  "_version" : 1,
+  "result" : "created",
+  "_shards" : {
+    "total" : 2,
+    "successful" : 1,
+    "failed" : 0
+  },
+  "_seq_no" : 1,
+  "_primary_term" : 1
+}
+
+== DELETE /inspections
+
+== Response, from DELETE
+{
+  "acknowledged" : true
+}
