@@ -68,3 +68,13 @@ POST -> we can specify the name of this index (here = 'inspections', the type is
   }
 }
 
+== PUT /inspections/_doc
+{
+
+"business_address":"660 Sacramento St",
+"business_city":"San Fransisco",
+"business_id":"2228"
+
+}
+
+== RESPONSE , an error
