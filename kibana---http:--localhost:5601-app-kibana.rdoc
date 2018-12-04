@@ -11,7 +11,10 @@ Run this in kibana (http://localhost:5601/app/kibana#/dev_tools/console?_g=() )
   "business_id":"2228"
 }
 
-== Response 
+POST -> we can specify the name of this index (here = 'inspections', the type is '_doc' for every document .
+
+
+== Response (on the right) , I have 2 documents ( "total" : 2)
 {
   "_index" : "inspections",
   "_type" : "_doc",
