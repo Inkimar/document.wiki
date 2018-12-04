@@ -119,3 +119,42 @@ AGAIN, now with a number
 possible to add multiple, using _bulk.
 25 min. into the video.
 
+== example search, matching  "business_city": "San Fransisco"  :
+GET /inspections/_doc/_search
+{
+  "query": {
+    "match": {
+      "business_city": "San Fransisco"
+    }
+  }
+}
+
+== RESPONSE
+{
+  "took" : 21,
+  "timed_out" : false,
+  "_shards" : {
+    "total" : 5,
+    "successful" : 5,
+    "skipped" : 0,
+    "failed" : 0
+  },
+  "hits" : {
+    "total" : 1,
+    "max_score" : 0.5753642,
+    "hits" : [
+      {
+        "_index" : "inspections",
+        "_type" : "_doc",
+        "_id" : "zcCNeWcBpPkIe4StQldz",
+        "_score" : 0.5753642,
+        "_source" : {
+          "business_address" : "660 Sacramento St",
+          "business_city" : "San Fransisco",
+          "business_id" : "2228"
+        }
+      }
+    ]
+  }
+}
+
