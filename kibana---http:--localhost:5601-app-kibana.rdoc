@@ -1,19 +1,28 @@
-choose tools
+= Able to run elasticsearch+kibana:
 
-GET _search
+REST points:
+
+Run this in kibana (http://localhost:5601/app/kibana#/dev_tools/console?_g=() )
+
+== POST /inspections/_doc
 {
-  "query": {
-    "match_all": {}
-  }
+  "business_address":"660 Sacramento St",
+  "business_city":"San Fransisco",
+  "business_id":"2228"
 }
 
+== Response 
 {
-  "name" : "Elastic",
-  "location" : {
-   "location" : {
-     "state" : "CA",
-     "zipcode" : 94123
-   }
-  }
+  "_index" : "inspections",
+  "_type" : "_doc",
+  "_id" : "zMANeWcBpPkIe4StCldm",
+  "_version" : 1,
+  "result" : "created",
+  "_shards" : {
+    "total" : 2,
+    "successful" : 1,
+    "failed" : 0
+  },
+  "_seq_no" : 0,
+  "_primary_term" : 1
 }
-
