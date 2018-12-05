@@ -189,3 +189,5 @@ version 6.3 - you can execute basic SQL-commands
 run -> ./elasticsearch-sql-cli
 sql-prompt appears
  
+
+
