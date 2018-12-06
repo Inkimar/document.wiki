@@ -39,7 +39,8 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 ***
 
 
-# ulimit ("User limits - limit the use of system-wide resources." ) 
+# ulimit ("User limits" ) 
+"User limits - limit the use of system-wide resources." 
 https://ss64.com/bash/ulimit.html
 https://www.tecmint.com/increase-set-open-file-limits-in-linux/
 
