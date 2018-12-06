@@ -27,6 +27,8 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#docker-c
 * [Configuring Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/settings.html)
 * [JVM options](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/jvm-options.html)
 * elasticsearch.yml
+* 'Verify the `init system` for the Docker daemon is already setting those'
+*  se -> --ulimit nofile=65536:65536 
 
 # Notes for production use and defaults
 https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_for_production_use_and_defaults
@@ -35,6 +37,8 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 * "It is important to ensure increased ulimits for nofile and nproc are available for the Elasticsearch containers. Verify the init system for the Docker daemon is already setting those to acceptable values and, if needed, adjust them in the Daemon, or override them per container, for example using docker run: "
 
 # ulimit
+https://www.tecmint.com/increase-set-open-file-limits-in-linux/
+
 " In Linux, you can change the maximum amount of open files. You may modify this number by using the ulimit command"
 
 * cat /proc/sys/fs/file-max (The number you will see, shows the number of files that a user can have opened per login session.) (1621466)
