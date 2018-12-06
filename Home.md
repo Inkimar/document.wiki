@@ -70,3 +70,9 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 
 "Swapping needs to be disabled for performance and node stability."
 -e "bootstrap.memory_lock=true" --ulimit memlock=-1:-1
+
+## Other settings
+
+1. ES_JAVA_OPTS environment to set the heap size
+2. Pin your deployments to a specific version of the Elasticsearch Docker image. For example, docker.elastic.co/elasticsearch/elasticsearch:6.6.0
+3. Always use a volume bound on /usr/share/elasticsearch/data (we do, see volumes and 'es_data')
