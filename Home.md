@@ -36,11 +36,13 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 * uid:gid 1000:1000
 * "It is important to ensure increased ulimits for nofile and nproc are available for the Elasticsearch containers. Verify the init system for the Docker daemon is already setting those to acceptable values and, if needed, adjust them in the Daemon, or override them per container, for example using docker run: "
 
-# ulimit
+# ulimit ("User limits - limit the use of system-wide resources." ) 
+https://ss64.com/bash/ulimit.html
 https://www.tecmint.com/increase-set-open-file-limits-in-linux/
 
-" In Linux, you can change the maximum amount of open files. You may modify this number by using the ulimit command"
+"In Linux, you can change the maximum amount of open files. You may modify this number by using the ulimit command"
 
+* docker exec elasticsearch /bin/bash -c 'ulimit -Hn && ulimit -Sn && ulimit -Hu && ulimit -Su' 
 * cat /proc/sys/fs/file-max (The number you will see, shows the number of files that a user can have opened per login session.) (1621466)
 * check hard limit (ulimit -Hn) - 4096 (my laptop) - can be different for different users
 * check soft limit (ulimit -Sn) - 1024 (my laptop) - can be different for different users
