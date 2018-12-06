@@ -19,3 +19,8 @@ kontrollera:
 * `$ curl http://127.0.0.1:9200`
 * `$ curl http://127.0.0.1:9200/_cat/health`
  
+# Configuring Elasticsearch with Docker
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#docker-configuration-methods
+* Elasticsearch loads its configuration from files under /usr/share/elasticsearch/config/.
+* [Configuring Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/settings.html)
+
