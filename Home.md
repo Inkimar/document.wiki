@@ -95,6 +95,6 @@ https://docs.docker.com/storage/storagedriver/device-mapper-driver/#configure-di
 
 
 # Next steps
-*     Learn how to configure Elasticsearch.
-*     Configure important Elasticsearch settings.
-*     Configure important system settings. 
+* Learn how to configure Elasticsearch.
+* Configure important Elasticsearch settings.
+* Configure important system settings. 
