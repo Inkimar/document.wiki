@@ -106,7 +106,29 @@ https://docs.docker.com/config/containers/logging/configure/#configure-the-defau
 "Consider centralizing your logs by using a different logging driver. Also note that the default json-file logging driver is not ideally suited for production use. " 
 "Each Docker daemon has a default logging driver, which each container uses unless you configure it to use a different logging driver." - there are 'logging drivers plugins'
 
-# Next steps
+## Next steps
 * Learn how to configure Elasticsearch.
 * Configure important Elasticsearch settings.
 * Configure important system settings. 
+
+# Configuring Elasticsearch
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/settings.html
+
+* elasticsearch.yml for configuring Elasticsearch
+* jvm.options for configuring Elasticsearch JVM settings
+* log4j2.properties for configuring Elasticsearch logging 
+
+# important System Configuration
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/system-config.html
+
+# Setting the JVM options
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/jvm-options.html
+
+* "You should **rarely** need to change Java Virtual Machine (JVM) options. If you do, the most likely change is setting the heap size. The remainder of this document explains in detail how to set JVM options."
+* "is via the jvm.options configuration file"
+* When using the RPM or Debian packages, ES_JAVA_OPTS can be specified in the system configuration file.
+
+# Monitoring Elasticsearch ?
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/es-monitoring.html
+
+
