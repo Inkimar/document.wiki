@@ -89,3 +89,6 @@ update the /etc/docker/daemon.json
 
 For production:
 https://docs.docker.com/storage/storagedriver/device-mapper-driver/#configure-direct-lvm-mode-for-production
+
+### logging driver ..
+ "Consider centralizing your logs by using a different logging driver. Also note that the default json-file logging driver is not ideally suited for production use. " 
