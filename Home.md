@@ -16,7 +16,7 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html
 `To apply the setting on a live system type: sysctl -w vm.max_map_count=262144`
 
 kontrollera:
-$ curl http://127.0.0.1:9200
+`$ curl http://127.0.0.1:9200
 {
   "name" : "qEtCytB",
   "cluster_name" : "docker-cluster",
@@ -33,6 +33,7 @@ $ curl http://127.0.0.1:9200
     "minimum_index_compatibility_version" : "5.0.0"
   },
   "tagline" : "You Know, for Search"
-}
+}`
+
 ingimar@Ingimar-HP ~ $ curl http://127.0.0.1:9200/_cat/health
  
