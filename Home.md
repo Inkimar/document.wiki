@@ -32,4 +32,4 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#docker-c
 https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_for_production_use_and_defaults
 
 * uid:gid 1000:1000
-"It is important to ensure increased ulimits for nofile and nproc are available for the Elasticsearch containers. Verify the init system for the Docker daemon is already setting those to acceptable values and, if needed, adjust them in the Daemon, or override them per container, for example using docker run: "
+* "It is important to ensure increased ulimits for nofile and nproc are available for the Elasticsearch containers. Verify the init system for the Docker daemon is already setting those to acceptable values and, if needed, adjust them in the Daemon, or override them per container, for example using docker run: "
