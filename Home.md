@@ -75,4 +75,5 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 
 1. ES_JAVA_OPTS environment to set the heap size
 2. Pin your deployments to a specific version of the Elasticsearch Docker image. For example, docker.elastic.co/elasticsearch/elasticsearch:6.6.0
-3. Always use a volume bound on /usr/share/elasticsearch/data (we do, see volumes and 'es_data')
+3. Always use a volume bound on /usr/share/elasticsearch/data (we do, see volumes and 'es_data'), fast I/O ? advanced Docker volume plugins ->  https://docs.docker.com/engine/extend/legacy_plugins/ 
+4. devicemapper, storage driver - make sure you are not using the default `loop-lvm`, configure the docker-engine to use `direct-lvm` instead
