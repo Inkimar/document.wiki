@@ -64,4 +64,5 @@ till exempel, lägg till följande i filen:
 fs.file-max=500000
 
 # Swapping
-
+"Swapping needs to be disabled for performance and node stability."
+-e "bootstrap.memory_lock=true" --ulimit memlock=-1:-1
