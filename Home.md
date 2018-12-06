@@ -60,7 +60,8 @@ With the above command the changes you have made will only remain active until t
 
 vi /etc/sysctl.conf
 
-Add the following line:
+till exempel, lägg till följande i filen:
 fs.file-max=500000
 
+# Swapping
 
