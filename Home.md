@@ -78,7 +78,7 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 3. Always use a volume bound on /usr/share/elasticsearch/data (we do, see volumes and 'es_data'), fast I/O ? advanced Docker volume plugins ->  https://docs.docker.com/engine/extend/legacy_plugins/ 
 4. devicemapper, storage driver - make sure you are not using the default `loop-lvm`, configure the docker-engine to use `direct-lvm` instead (https://docs.docker.com/storage/storagedriver/device-mapper-driver/)
 
-### configure docker with the devicemapper storage driver
+### configure docker with the devicemapper storage driver ( we probably do not need the devicemapper ...)
 'if you are using the devicemapper storage driver' - guess we are not
 meet the prerequisites
 update the /etc/docker/daemon.json
@@ -89,6 +89,17 @@ update the /etc/docker/daemon.json
 
 For production:
 https://docs.docker.com/storage/storagedriver/device-mapper-driver/#configure-direct-lvm-mode-for-production
+
+### overlay2 , tips from Manash
+The daemon.json looks like this.
+
+{
+    "storage-driver":"overlay2"
+}
+
+
+Also , overlay2 is the preferred storage driver, for all currently supported Linux distributions, and requires no extra configuration.
+https://docs.docker.com/storage/storagedriver/select-storage-driver/
 
 ### logging driver ..
 https://docs.docker.com/config/containers/logging/configure/#configure-the-default-logging-driver
