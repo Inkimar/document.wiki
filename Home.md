@@ -47,11 +47,11 @@ https://www.tecmint.com/increase-set-open-file-limits-in-linux/
 
 * docker exec elasticsearch /bin/bash -c 'ulimit -Hn && ulimit -Sn && ulimit -Hu && ulimit -Su' 
 * cat /proc/sys/fs/file-max (The number you will see, shows the number of files that a user can have opened per login session.) (1621466)
-* check hard limit (ulimit -Hn) , '-n open file descriptors' - 4096 (my laptop) 
-* check soft limit (ulimit -Sn) , '-n open file descriptors' - 1024 (my laptop) 
+*  ulimit -Hn : '-H' check hard limit , '-n open file descriptors' - 4096 (my laptop) 
+*  ulimit -Sn : '-S' check soft limit , '-n open file descriptors' - 1024 (my laptop) 
 
-* ulimit -n :  '-n' The maximum number of open file descriptors.
-* ulimit -u :  '-u' The maximum number of processes available to a single user
+* ulimit -n :  '-n' The maximum _number of open file descriptors_.
+* ulimit -u :  '-u' The maximum _number of processes_ available to a single user
 
 With the above command the changes you have made will only remain active until the next reboot. If you wish to apply them permanently, you will have to edit the following file:
 
