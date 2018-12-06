@@ -40,6 +40,8 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 
 
 ## ulimit ("User limits" ) 
+https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_for_production_use_and_defaults
+
 "User limits - limit the use of system-wide resources." 
 https://ss64.com/bash/ulimit.html
 https://www.tecmint.com/increase-set-open-file-limits-in-linux/
@@ -65,5 +67,6 @@ fs.file-max=500000
 
 ## Swapping
 https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_for_production_use_and_defaults
+
 "Swapping needs to be disabled for performance and node stability."
 -e "bootstrap.memory_lock=true" --ulimit memlock=-1:-1
