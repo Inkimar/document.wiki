@@ -37,5 +37,17 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#_notes_f
 # ulimit
 " In Linux, you can change the maximum amount of open files. You may modify this number by using the ulimit command"
 
-*cat /proc/sys/fs/file-max
+* cat /proc/sys/fs/file-max (The number you will see, shows the number of files that a user can have opened per login session.) (1621466)
+* check hard limit (ulimit -Hn) - 4096 (my laptop) - can be different for different users
+* check soft limit (ulimit -Sn) - 1024 (my laptop) - can be different for different users
+
+With the above command the changes you have made will only remain active until the next reboot. If you wish to apply them permanently, you will have to edit the following file:
+
+***
+
+vi /etc/sysctl.conf
+
+Add the following line:
+fs.file-max=500000
+
 
