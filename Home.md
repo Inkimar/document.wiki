@@ -6,6 +6,8 @@ https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html
 
 [production mode](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#docker-cli-run-prod-mode)
 
+**- add to document about the 'stage server' -**
+
 `linux`
 
 `The vm.max_map_count setting should be set permanently in /etc/sysctl.conf:`
