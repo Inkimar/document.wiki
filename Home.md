@@ -23,4 +23,5 @@ kontrollera:
 https://www.elastic.co/guide/en/elasticsearch/reference/6.x/docker.html#docker-configuration-methods
 * Elasticsearch loads its configuration from files under /usr/share/elasticsearch/config/.
 * [Configuring Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/settings.html)
+* [JVM options](https://www.elastic.co/guide/en/elasticsearch/reference/6.x/jvm-options.html)
 
