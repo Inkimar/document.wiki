@@ -1,6 +1,15 @@
 # R and Shiny
 
-https://www.packtpub.com/web-development/web-application-development-r-using-shiny 
+https://www.packtpub.com/web-development/web-application-development-r-using-shiny <p>
+
+**Errata**
+`Errata type: Typo | Page number: 25
+
+The first line on the second paragraph on page 25 has incorrect code. The correct one is as follows (the correction is highlighted): ` (https://www.packtpub.com/codedownloaderrata)
+
+ 
+
+"An output element is defined next with output$textDisplay <- renderText({..})."
 
 ## documents
 1. goo.gl/M0RQ5z 
