@@ -1,5 +1,7 @@
 # R and Shiny
 
+https://www.packtpub.com/web-development/web-application-development-r-using-shiny 
+
 ## documents
 1. goo.gl/M0RQ5z 
 2. -> https://www.nceas.ucsb.edu/files/scicomp/Dloads/RProgramming/BestFirstRTutorial.pdf 
@@ -20,5 +22,15 @@
 
 1. read.table() or read.csv()
 
+
+## dataframes, list, arrays and matrices
+
+### dataframes
+'A **dataframe** is a special type of object in R which is designed to be useful for the storage and analysis of data' <p>
+
+1. rectangular data structure
+2. read down the row
+3. mix of datatypes is supported 
+4. subsetting and variable extraction can be done easily : select rows and variables within a dataframe
 
 
