@@ -26,6 +26,7 @@ använt mig av DbVisualizer för att se de närmaste relationerna <p> (Free vers
 ### seqpublic todo
 1. skapa en shiny-app , utgå från R-appen ovan
 2. https://www.tychobra.com/posts/2020-01-29-shiny-crud-traditional/ (https://web.archive.org/web/20200213110214/https://www.tychobra.com/posts/2020-01-29-shiny-crud-traditional/) 
+3. Shiny-bok ("web application development with R using Shiny" by Chris Beely, Packt)
 
 
 # Senare
