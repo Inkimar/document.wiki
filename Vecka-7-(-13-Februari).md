@@ -18,6 +18,8 @@ https://kanbanflow.com/board/2vD1Gv
 
 ## Naturforskaren
 
+Kontakt med Linda, samtal ... svara denna veckan , prata med AndTel imorgon ?
+
 1. Flytta kod från github-repo x till github-repo Naturhistoriska (privat)
 2. Flytta databas, flytta kontent till github-repo Naturhistoriska ? 
 3. Dockerisera naturforskaren
