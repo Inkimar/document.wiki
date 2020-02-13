@@ -21,9 +21,11 @@ använt mig av DbVisualizer för att se de närmaste relationerna <p> (Free vers
 1. användning av 'VIEWS' för att förenkla en 'relations-fråga'
 2. använt mig av postgres 'COPY' statement för att kopiera 'vyn' till en CSV-fil
 3. skapat en mindre applikation i R för att visualisera noderna på en leaflet-karta ( [[R app för att visualisera]] )
+4. testa R och db 
 
 ### seqpublic todo
 1. skapa en shiny-app , utgå från R-appen ovan
+2. https://www.tychobra.com/posts/2020-01-29-shiny-crud-traditional/ (https://web.archive.org/web/20200213110214/https://www.tychobra.com/posts/2020-01-29-shiny-crud-traditional/) 
 
 
 # Senare
