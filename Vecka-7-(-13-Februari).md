@@ -9,10 +9,20 @@ https://kanbanflow.com/board/2vD1Gv
 
 ## SeqDB
 
-1. seqdb och cgi, felaktig import
+1. seqdb och cgi, felaktig import ( hur backer vi, ta bort 1 efter 1, tillsammans med ThoKäll)
 2. seqdb och IBA-projektet
 3. Seqqdb och Labbet
 4. Seqdb och licens ? (mail från FrRo)
+
+## SeqPublic
+se https://github.com/CGI-NRM/SeqDB-documentation/wiki <p>
+använt mig av DbVisualizer för att se de närmaste relationerna <p> (Free version 10.0.26)
+
+1. användning av 'VIEWS' för att förenkla en 'relations-fråga'
+2. använt mig av postgres 'COPY' statement för att kopiera 'vyn' till en CSV-fil
+3. skapat en mindre applikation i R för att visulaisera noderna på en leaflet-karta
+2. skapa en shiny-app
+
 
 # Senare
 
