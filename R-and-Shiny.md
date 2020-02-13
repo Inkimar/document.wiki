@@ -8,7 +8,9 @@ https://www.packtpub.com/web-development/web-application-development-r-using-shi
 Errata type: Typo | Page number: 25
 
 The first line on the second paragraph on page 25 has incorrect code. The correct one is as follows (the correction is highlighted): 
-``` (https://www.packtpub.com/codedownloaderrata)
+
+``` 
+(https://www.packtpub.com/codedownloaderrata)
 
  
 
