@@ -20,7 +20,7 @@ använt mig av DbVisualizer för att se de närmaste relationerna <p> (Free vers
 
 1. användning av 'VIEWS' för att förenkla en 'relations-fråga'
 2. använt mig av postgres 'COPY' statement för att kopiera 'vyn' till en CSV-fil
-3. skapat en mindre applikation i R för att visulaisera noderna på en leaflet-karta
+3. skapat en mindre applikation i R för att visulaisera noderna på en leaflet-karta [[R app för att visualisera]]
 2. skapa en shiny-app
 
 
