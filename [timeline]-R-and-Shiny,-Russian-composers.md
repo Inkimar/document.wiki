@@ -1,3 +1,6 @@
+## Shiny app, read from csv
+1. https://github.com/Inkimar/russia_timelines/wiki/Russia,-Composers-Timeline 
+
 ## Shiny app
 
 Fetching in Russian classical composers, their lifetime <p>
