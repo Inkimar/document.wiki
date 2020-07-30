@@ -197,3 +197,5 @@ devtools::install_github("dkahle/ggmap")
 ```
 
 https://github.com/ChrisBeeley/gapminder
+
+runGitHub("gapminder", "ChrisBeeley")
