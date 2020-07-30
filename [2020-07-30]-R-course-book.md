@@ -54,3 +54,7 @@ plot(x = 1947 : 1962, y=longley$GNP, type="l",
 ```
 
 ?plot -> "l" for lines,
+
+```
+ggplot(longley, aes(x=1947:1962,y=GNP))+geom_line()+xlab("Year")+ggtitle("ggplot2")
+```
