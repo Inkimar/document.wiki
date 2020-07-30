@@ -195,3 +195,5 @@ install.packages("devtools")
 library(devtools)
 devtools::install_github("dkahle/ggmap")
 ```
+
+https://github.com/ChrisBeeley/gapminder
