@@ -110,7 +110,9 @@ library(shiny) #load shiny at beginning of both scripts
 
 function(input, output) {
   output$textDisplay = renderText({
-    paste0("You said '", input$comment,"'.There are ", nchar(input$comment),  " characters in this.") })     
+    paste0("You said '", input$comment,
+           "'.There are ", nchar(input$comment),  
+           " characters in this.") })     
 }
 ```
 
