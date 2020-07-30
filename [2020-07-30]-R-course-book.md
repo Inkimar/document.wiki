@@ -78,4 +78,40 @@ alla exempel -> runExample()
 # Interactive Shiny documents in RMarkdown 
 
 ## problems related to pandoc?
-For more on installing Pandoc onLinux, Windows, or Mac, go to pandoc.org/installing.html.
+For more on installing Pandoc onLinux, Windows, or Mac, go to pandoc.org/installing.html. <p>
+
+https://gist.github.com/ChrisBeeley/ab916ac1cf19cb144194 
+
+
+## Shiny , ui.R and server.R
+
+### ui.R
+```
+library(shiny) #load shiny at beginning of both scripts
+
+fluidPage(
+  titlePanel("Minimal Application"),
+  sidebarLayout(
+    sidebarPanel(
+      textInput(inputId = "comment",
+                label ="Say something",
+                value ="")),
+    mainPanel(
+      h3("This is you saying it"),
+      textOutput("textDisplay")
+    )
+    )
+  )
+```
+### server.R
+
+```
+library(shiny) #load shiny at beginning of both scripts
+
+function(input, output) {
+  output$textDisplay = renderText({
+    paste0("You said '", input$comment,"'.There are ", nchar(input$comment),  " characters in this.") })     
+}
+```
+
+
