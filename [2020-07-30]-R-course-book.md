@@ -38,5 +38,5 @@ https://cran.r-project.org/web/views/Graphics.html
 we will use the table() command to count the number of each type of car ('class'). <p>
 
 `table(mpg$class)` <p>
-2seater    compact    midsize    minivan     pickup subcompact        suv 
+`2seater    compact    midsize    minivan     pickup subcompact        suv `
          5         47         41         11         33         35         62 
