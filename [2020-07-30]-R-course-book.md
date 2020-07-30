@@ -103,7 +103,7 @@ fluidPage(
     )
   )
 ```
-### server.R
+### server.R (1) 
 
 ```
 library(shiny) #load shiny at beginning of both scripts
@@ -116,9 +116,30 @@ function(input, output) {
 }
 ```
 
+### server.R (2) 
+
+```
+library(shiny) #load shiny at beginning of both scripts
+
+shinyServer(function(input, output) { # define application in here
+  
+  output$textDisplay <- renderText({ # mark function as reactive
+    # and assign to output$textDisplay for passing to ui.R
+    
+    paste0("You said '", input$comment,           # from the text
+           "'. There are ", nchar(input$comment), # input control as
+           " characters in this.")                # defined in ui.R
+    
+  })
+  
+})
+```
+
 ## ChrisBeeley , gist
 https://gist.github.com/ChrisBeeley 
 
 ### dataload
 https://gist.github.com/ChrisBeeley/488c3a8fa35b57d8b40232d70e1dfdc9
 
+# shiny , html-tags
+https://shiny.rstudio.com/articles/html-tags.html
