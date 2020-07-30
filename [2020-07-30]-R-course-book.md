@@ -18,6 +18,11 @@ https://cran.r-project.org/web/views/Graphics.html
 1. install.packages("ggplot2")
 2. library(ggplot2)
 
+### datasets
+1. mpg -> cars
+2. longley (us only ?)
+
+
 **mpg** 
 ```
 # A tibble: 234 x 11
