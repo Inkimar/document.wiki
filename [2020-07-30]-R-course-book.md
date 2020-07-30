@@ -34,3 +34,8 @@ https://cran.r-project.org/web/views/Graphics.html
  9 audi         a4 quattro   1.8  1999     4 auto(l5)   4        16    25 p     compact
 10 audi         a4 quattro   2    2008     4 manual(m6) 4        20    28 p     compact
 ```
+
+we will use the table() command to count the number of each type of car ('class'). <p>
+`table(mpg$class)`
+2seater    compact    midsize    minivan     pickup subcompact        suv 
+         5         47         41         11         33         35         62 
