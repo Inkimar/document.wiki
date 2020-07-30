@@ -1,6 +1,8 @@
 https://cran.r-project.org/doc/manuals/R-admin.html 
 
-# site - https://www.statmethods.net/ 
+# Gallery
+https://shiny.rstudio.com/gallery/
+
 
 
 # load data
