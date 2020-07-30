@@ -16,8 +16,9 @@ https://cran.r-project.org/web/views/Graphics.html
 
 ## ggplot2 , will use the mpg dataset the comes with the ggplot2-package
 1. install.packages("ggplot2")
+2. library(ggplot2)
 
-mpg 
+**mpg** 
 ```
 # A tibble: 234 x 11
    manufacturer model      displ  year   cyl trans      drv     cty   hwy fl    class  
