@@ -73,3 +73,6 @@ alla exempel -> runExample()
 ## tutorials 
 1. http://rstudio.github.io/shiny/tutorial/ (deprecated)
 2. https://shiny.rstudio.com/
+
+
+# Interactive Shiny documents in RMarkdown 
