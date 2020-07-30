@@ -40,3 +40,5 @@ we will use the table() command to count the number of each type of car ('class'
 `table(mpg$class)` <p>
 `2seater    compact    midsize    minivan     pickup subcompact        suv `
          5         47         41         11         33         35         62 
+
+`barplot(table(mpg$class), main="Base graphics")`
