@@ -76,3 +76,6 @@ alla exempel -> runExample()
 
 
 # Interactive Shiny documents in RMarkdown 
+
+## problems related to pandoc?
+For more on installing Pandoc onLinux, Windows, or Mac, go to pandoc.org/installing.html.
