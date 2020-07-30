@@ -58,3 +58,14 @@ plot(x = 1947 : 1962, y=longley$GNP, type="l",
 ```
 ggplot(longley, aes(x=1947:1962,y=GNP))+geom_line()+xlab("Year")+ggtitle("ggplot2")
 ```
+
+# installing shiny
+
+```
+library(shiny)
+runExample("01_hello")
+```
+
+## tutorials 
+1. http://rstudio.github.io/shiny/tutorial/ (deprecated)
+2. https://shiny.rstudio.com/
