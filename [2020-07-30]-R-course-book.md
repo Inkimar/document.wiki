@@ -3,7 +3,11 @@ https://cran.r-project.org/doc/manuals/R-admin.html
 # Gallery
 https://shiny.rstudio.com/gallery/
 
+# shiny and ui.R
+https://shiny.rstudio.com/articles/layout-guide.html 
 
+### 'Tabsets' - får tabbar eller flikar
+### Fluid Grid System 
 
 # load data
 
@@ -169,3 +173,12 @@ https://gist.github.com/ChrisBeeley/488c3a8fa35b57d8b40232d70e1dfdc9
 
 # shiny , html-tags
 https://shiny.rstudio.com/articles/html-tags.html
+
+
+# fetching from internet
+```
+library(shiny)  
+runGist(6571951)
+
+Downloading https://gist.github.com/6571951/download
+```
