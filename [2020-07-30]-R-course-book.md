@@ -176,6 +176,9 @@ https://shiny.rstudio.com/articles/html-tags.html
 
 
 # fetching from internet
+
+gist.github.com/ChrisBeeley/6571951
+
 ```
 library(shiny)  
 runGist(6571951)
