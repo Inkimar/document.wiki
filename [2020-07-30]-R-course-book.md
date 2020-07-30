@@ -187,3 +187,11 @@ Downloading https://gist.github.com/6571951/download
 ```
 
 This is one of the several built-in functions of Shiny that allow you to run codehosted on the internet
+
+
+# Gapminder
+```
+install.packages("devtools")
+library(devtools)
+devtools::install_github("dkahle/ggmap")
+```
