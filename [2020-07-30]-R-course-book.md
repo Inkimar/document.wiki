@@ -47,3 +47,10 @@ we will use the table() command to count the number of each type of car ('class'
          5         47         41         11         33         35         62 
 
 `barplot(table(mpg$class), main="Base graphics")`
+
+```
+plot(x = 1947 : 1962, y=longley$GNP, type="l", 
+     xlab = "Year" ,main = "Base graphics")
+```
+
+?plot -> "l" for lines,
